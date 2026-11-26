@@ -23,7 +23,7 @@ const quotes=[
 ["Friedrich Nietzsche","Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."],
 ["Marcus Aurelius","Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth."],
 ["Rumi - my deepest favourite","I searched for God and found only myself. I searched for myself and found only God."],
-["◆ By Unknown Person from my dream","The universe answers other prayer through you, so be there"]
+["◆ By Unknown Person from my dream","The Universe Answers Other's Prayer through you, SO BE THERE!"]
 ] as const;
 const books=["Ahlam","Animal Farm","1984","Meditations","Mastery","48 Laws of Power","Wings of Fire","Read People Like a Book","What Every Body Is Saying","Ikigai","Psychology of Money","Thajasiyaya Vhami","New World Order"];
 const interests=["Random research","Existentialism x Nihilism","Light Triad / Dark Triad","Frequencies and energy","Cyberdecks from scrap","Stories and poems"];
