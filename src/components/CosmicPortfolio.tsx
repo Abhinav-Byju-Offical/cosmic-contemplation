@@ -31,6 +31,7 @@ function ChapterTitle({number,label,title}:{number:string;label:string;title:str
 
 export function CosmicPortfolio(){
  const [activeBook,setActiveBook]=useState(0);
+ const [activeQuote,setActiveQuote]=useState(3);
  const [menuOpen,setMenuOpen]=useState(false);
  const [entered,setEntered]=useState(false);
  const [count,setCount]=useState(0);
@@ -90,7 +91,12 @@ export function CosmicPortfolio(){
    })}</div>
    <div className="award" data-reveal><div className="award-medal" aria-hidden="true"><Trophy/><span>AWARD</span><b>2024</b></div><div><p className="award-tag">★ Award / Recognition</p><h3>National Finalist<br/>ILLUM 24</h3><p className="award-copy">Selected among the top teams nationwide for PREL-48 — a raw idea turned into a working answer for a real community problem.</p><small>TEAM POWEROFGALAXY48 / CRESCENT PUBLIC SCHOOL</small></div></div>
   </section>
-  <section className="words-scene"><div data-reveal><ChapterTitle number="03" label="WORDS" title="THOUGHTS THAT STAY."/></div><div className="quote-track">{quotes.map(([author,quote],i)=><blockquote key={author} className={i===3?"active":""} data-reveal style={{"--delay":`${i*90}ms`} as CSSProperties}><span>0{i+1}</span><p>{quote}</p><cite>{author}</cite></blockquote>)}</div></section>
+  <section className="words-scene"><div data-reveal><ChapterTitle number="03" label="WORDS" title="THOUGHTS THAT STAY."/></div><div className="quote-editorial" data-reveal>
+   <div className="quote-feature">
+    {quotes[activeQuote] ? <div className="quote-feature-content" key={activeQuote}><div className="quote-meta"><span>FIELD NOTE / 0{activeQuote+1}</span><span>AB / WORDS</span></div><p>{quotes[activeQuote][1]}</p><cite>{quotes[activeQuote][0]}</cite></div> : null}
+   </div>
+   <div className="quote-index" role="group" aria-label="Choose a quote"><span className="quote-index-title">THE COLLECTION <i>04 FRAGMENTS</i></span>{quotes.map(([author],i)=><Button key={author} type="button" variant="ghost" className="quote-choice" aria-label={`Read quote by ${author}`} aria-pressed={activeQuote===i} onClick={()=>setActiveQuote(i)}><span className="quote-choice-number">0{i+1}</span><span className="quote-choice-author">{author}</span><ArrowUpRight aria-hidden="true"/></Button>)}</div>
+  </div></section>
 
   <section id="library" className="library-scene"><div className="archive-lines" aria-hidden="true"><i/><i/><i/><i/></div><div data-reveal><ChapterTitle number="04" label="LIBRARY" title="THIRTEEN DOORS."/></div><div className="archive-index"><span>PRIVATE ARCHIVE</span><span>VOL. 01—13</span><span>KERALA / 2026</span></div><p className="book-instruction" data-reveal><BookOpen/> Choose a spine</p><div className="books" data-reveal>{books.map((book,i)=><button key={book} className={activeBook===i?"active":""} onMouseEnter={()=>setActiveBook(i)} onFocus={()=>setActiveBook(i)} aria-label={`Select ${book}`}><span>{String(i+1).padStart(2,"0")}</span><b>{book}</b><i/></button>)}</div><div className="book-readout" data-reveal><span>{String(activeBook+1).padStart(2,"0")} / 13</span><h3>{books[activeBook]}</h3><p>{activeBook===0?"Thaslim Kabeer / Must read":activeBook===1?"George Orwell / Favourite":"A volume in the constellation"}</p></div></section>
   <section id="mind" className="mind-scene"><div data-reveal><ChapterTitle number="05" label="MIND" title="SIX SIGNALS, ONE CORE."/></div><div className="thought-machine" data-reveal>
