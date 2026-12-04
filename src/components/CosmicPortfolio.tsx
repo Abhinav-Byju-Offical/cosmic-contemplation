@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import heroAsset from "@/assets/cosmic-astronaut.jpg";
 
 const inquiries = [
-["01","Human Consciousness & Non-verbal Psychology","Energy, awareness and the sentences bodies say out loud."],
+["01","Human Consciousness & Nonverbal-Psychology","Energy, awareness and the sentences bodies say out loud."],
 ["02","Systems & Agendas / Global Institutions","How structures shape incentives, narratives, policy and influence."],
 ["03","Micro Plastics & Quantum Physics","Tracing invisible polymers while exploring the strange rules of matter."],
 ] as const;
