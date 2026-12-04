@@ -6,12 +6,9 @@ import { Button } from "@/components/ui/button";
 import heroAsset from "@/assets/cosmic-astronaut.jpg";
 
 const inquiries = [
-["01","Human Consciousness","Energy, awareness and the medical frame around them."],
-["02","Quantum Physics","Where measurement quietly breaks intuition."],
-["03","Non-verbal Psychology","The sentences bodies say out loud."],
-["04","Systems & Agendas","How structures shape incentive, narrative and policy."],
-["05","Global Institutions","Funding flows and the mechanics of influence."],
-["06","Micro Plastics","Tracing invisible polymers through water, soil and bloodstreams."],
+["01","Human Consciousness & Non-verbal Psychology","Energy, awareness and the sentences bodies say out loud."],
+["02","Systems & Agendas / Global Institutions","How structures shape incentives, narratives, policy and influence."],
+["03","Micro Plastics & Quantum Physics","Tracing invisible polymers while exploring the strange rules of matter."],
 ] as const;
 const projects = [
 ["01","WEB DESIGN","Brilliant Driving Institute","A conversion-focused digital home for a local driving school.","https://brillaintdrivinginstitute.netlify.app/"],
