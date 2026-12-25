@@ -15,6 +15,8 @@ const projects = [
 ["02","WEB DESIGN","Thaslim Kabeer","An author's website shaped by quiet typography and a book-first layout.","https://thaslimkabeer.netlify.app/"],
 ["03","HARDWARE PROTOTYPE","PREL-48","Plastic Redemption: Earth's Liberation - a working response to plastic waste.","https://www.youtube.com/watch?v=qmoXq_uKwno"],
  ["04","STARTUP · IN PROGRESS","PinKerala","A peer-to-peer marketplace for authentic and pre-loved Kerala goods — listings, request boards, courier logistics and 7-day escrow. Currently 30% built.",""],
+ ["05","PORTFOLIO WEBSITE","Munavvir V M","A personal portfolio bringing Munavvir’s work, skills and digital presence together.","https://munavvirvm.netlify.app/"],
+ ["06","BRAND & E-COMMERCE","The Jar of Albums","Founded by Dhanya Raj S, The Jar of Albums offers nationwide photo framing, printing, custom mugs, and event packages to turn memories into keepsakes.","https://jarofalbums.netlify.app/"],
 ] as const;
 const quotes=[
 ["Friedrich Nietzsche","Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you."],
